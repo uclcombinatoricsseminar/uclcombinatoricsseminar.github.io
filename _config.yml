@@ -21,8 +21,8 @@ plugins:
 title: UCL Combinatorics Seminar
 description: UCL Combinatorics Seminar website
 url: https://uclcombinatoricsseminar.github.io
-baseurl: /UCL_Combinatorics_Seminar
-repository: uclcombinatoricsseminar/UCL_Combinatorics_Seminar
+baseurl: ""
+repository: uclcombinatoricsseminar/uclcombinatoricsseminar.github.io
 
 exclude:
   - Dockerfile

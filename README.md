@@ -1,6 +1,6 @@
 # UCL Combinatorics Seminar
 
-Jekyll source for the [UCL Combinatorics Seminar](https://uclcombinatoricsseminar.github.io/UCL_Combinatorics_Seminar/), migrated from the [original seminar repository](https://github.com/uclcombiseminar/uclcombiseminar.github.io).
+Jekyll source for the [UCL Combinatorics Seminar](https://uclcombinatoricsseminar.github.io/), migrated from the [original seminar repository](https://github.com/uclcombiseminar/uclcombiseminar.github.io).
 
 ## Publish with GitHub Pages
 
@@ -14,4 +14,4 @@ In the repository's **Settings → Pages**, select **Deploy from a branch**, the
 
 ## Preview locally
 
-With Ruby 3.3 and Bundler installed, run `bundle install` and then `bundle exec jekyll serve`. With Docker, run `docker compose up --build` instead. Open [the local preview](http://localhost:4000/UCL_Combinatorics_Seminar/).
+With Ruby 3.3 and Bundler installed, run `bundle install` and then `bundle exec jekyll serve`. With Docker, run `docker compose up --build` instead. Open [the local preview](http://localhost:4000/).

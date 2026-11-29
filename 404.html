@@ -1,0 +1,18 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+---
+<script>
+  const oldPrefix = '/UCL_Combinatorics_Seminar';
+  const oldPath = window.location.pathname;
+
+  if (oldPath === oldPrefix || oldPath.startsWith(`${oldPrefix}/`)) {
+    const destination = new URL(window.location.href);
+    destination.pathname = oldPath.slice(oldPrefix.length) || '/';
+    window.location.replace(destination.href);
+  }
+</script>
+
+<h1>Page not found</h1>
+<p><a href="{{ '/' | relative_url }}">UCL Combinatorics Seminar homepage</a></p>
