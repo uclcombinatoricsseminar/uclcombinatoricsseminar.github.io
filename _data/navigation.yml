@@ -1,0 +1,6 @@
+- name: Past Talks
+  link: /pasttalks.html
+- name: Upcoming Talks
+  link: /upcomingtalks.html
+- name: Home
+  link: /

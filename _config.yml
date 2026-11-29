@@ -1,0 +1,34 @@
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+collections:
+  tags:
+    output: true
+    permalink: tags/:path/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+title: UCL Combinatorics Seminar
+description: UCL Combinatorics Seminar website
+url: https://dralexeypokrovskiy.github.io
+baseurl: /UCL_Combinatorics_Seminar
+repository: dralexeypokrovskiy/UCL_Combinatorics_Seminar
+
+exclude:
+  - Dockerfile
+  - Gemfile
+  - Gemfile.lock
+  - docker-compose.yml
+  - README.md
+
+future: true
