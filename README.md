@@ -1,6 +1,6 @@
 # UCL Combinatorics Seminar
 
-Jekyll source for the [UCL Combinatorics Seminar](https://dralexeypokrovskiy.github.io/UCL_Combinatorics_Seminar/), migrated from the [original seminar repository](https://github.com/uclcombiseminar/uclcombiseminar.github.io).
+Jekyll source for the [UCL Combinatorics Seminar](https://uclcombinatoricsseminar.github.io/UCL_Combinatorics_Seminar/), migrated from the [original seminar repository](https://github.com/uclcombiseminar/uclcombiseminar.github.io).
 
 ## Publish with GitHub Pages
 

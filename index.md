@@ -2,9 +2,9 @@
 title: UCL Combinatorics Seminar
 ---
 
-The University College London (UCL) Combinatorics Seminar is held every Monday at 4&ndash;5pm during term time.
+The University College London (UCL) Combinatorics Seminar is held on Mondays at 12:00 during term time.
 
-The venue for seminars this term is **Room 346 at the <a href="https://www.openstreetmap.org/way/40253190" target=_blank>SSEES Bulding</a>**, 14–16 Taviton Street.<!--at <a href="https://www.openstreetmap.org/way/40205767" target=_blank>25, Gordon Street</a>.-->
+The venue for seminars this term is **Room 204, 40 Bernard Street**.
 
 To subscribe to the mailing list, please email Dr Alexey Pokrovskiy on _A [dot] Pokrovskiy [at] ucl [dot] ac [dot] uk_.
 

@@ -20,9 +20,9 @@ plugins:
 
 title: UCL Combinatorics Seminar
 description: UCL Combinatorics Seminar website
-url: https://dralexeypokrovskiy.github.io
+url: https://uclcombinatoricsseminar.github.io
 baseurl: /UCL_Combinatorics_Seminar
-repository: dralexeypokrovskiy/UCL_Combinatorics_Seminar
+repository: uclcombinatoricsseminar/UCL_Combinatorics_Seminar
 
 exclude:
   - Dockerfile
